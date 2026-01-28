@@ -1,8 +1,12 @@
 Members Present:
-A
+Cade
 Working on X
 Finished Y
 Blocked by Z
 
-B
+Cara
 ...
+
+Leo
+
+Matias
