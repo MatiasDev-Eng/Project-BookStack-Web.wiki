@@ -1,9 +1,6 @@
 Members Present:
 Cade
-Working on X
-Finished Y
-Blocked by Z
-
+First Lab Meeting, figured out plans for when team will meet up, got Overleaf set up so team can edit the SRS
 Cara
 ...
 
