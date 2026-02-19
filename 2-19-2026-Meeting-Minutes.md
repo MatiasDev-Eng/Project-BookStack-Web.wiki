@@ -6,7 +6,7 @@ Completed Component-level architectural diagram; Working on his third User Story
 
 Leo:
 
-Finished the Scheme Diagram and user case diagrams; Working on HTML Seller Pages
+Finishing up the Scheme Diagram and user case diagrams; Working on HTML Seller Pages
 
 Cara:
 
