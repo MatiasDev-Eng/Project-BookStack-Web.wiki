@@ -9,6 +9,6 @@ Cara:
 
 Matias:
 
-
+Worked on creating books for sellers.
 
 Leo:
