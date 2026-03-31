@@ -5,7 +5,7 @@ Cade:
 
 Cara:
 
-
+Updated book details page to no longer be static
 
 Matias:
 
