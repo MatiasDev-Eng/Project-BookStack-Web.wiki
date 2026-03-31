@@ -5,7 +5,7 @@ Cade:
 
 Cara:
 
-
+Added Java CI with Maven to workflow
 
 Matias:
 
